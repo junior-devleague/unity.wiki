@@ -1,6 +1,7 @@
 ## Jr DevLeague List of Projects
 
-### C# (Need repos for the concepts below) refer to https://www.tutorialspoint.com/csharp/csharp_tutorial.pdf
+### C# (Need repos for the concepts below) 
+- refer to https://www.tutorialspoint.com/csharp/csharp_tutorial.pdf
 
 + Basic Syntax
 
